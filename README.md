@@ -6,7 +6,7 @@ Retomei a programação em 2022 e mantenho prática contínua desde março de 20
 
 ### 🧩 Projetos
 
-- 🔍 **iSeek** (encerrado em 2026 por falta de investimento): marketplace de serviços SaaS multi-tenant que redesenhei como cofundador e responsável técnico, lançado em produção em abril de 2026.
+- 🔍 **iSeek** (encerrado em 2026 por falta de investimento): marketplace de serviços SaaS multi-tenant que redesenhei e desenvolvi como cofundador, lançado em produção em abril de 2026.
 - 🥋 **[LongHeApp](https://longhedao.com)**: sistema de gestão da minha escola de artes marciais, em uso, com manutenção pontual.
 - 🧱 **Plataforma de gestão para artes marciais** (em desenvolvimento): Java, Spring Boot, Next.js e PostgreSQL. É meu laboratório de aprendizado em Java.
 
